@@ -4,19 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="f824675e-4db9-445c-be79-72a0eb943283" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/hack25try2.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/model/best.pt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/model/warning.wav" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pyWord.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/twyYOLO.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/yoloDetect.py" afterDir="false" />
-    </list>
+    <list default="true" id="f824675e-4db9-445c-be79-72a0eb943283" name="Changes" comment="Finished" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -58,6 +46,7 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
@@ -84,12 +73,36 @@
       <updated>1763219288384</updated>
       <workItem from="1763219289444" duration="4515000" />
       <workItem from="1763228384505" duration="5855000" />
-      <workItem from="1763237342288" duration="14328000" />
+      <workItem from="1763237342288" duration="14560000" />
     </task>
+    <task id="LOCAL-00001" summary="Finished">
+      <option name="closed" value="true" />
+      <created>1763252552916</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1763252552916</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Finished" />
+    <option name="LAST_COMMIT_MESSAGE" value="Finished" />
   </component>
   <component name="com.intellij.coverage.CoverageDataManagerImpl">
     <SUITE FILE_PATH="coverage/hack25try2$temp.coverage" NAME="temp Coverage Results" MODIFIED="1763243451317" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$" />
